@@ -1,0 +1,28 @@
+# Ignorar archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar archivos de datos
+*.csv
+*.json
+
+# Ignorar archivos de configuración
+.env
+
+# Ignorar archivos de Docker
+*.log
+
+# Ignorar archivos de Airflow
+airflow/
+
+# Ignorar archivos de base de datos
+*.db
+
+# Ignorar archivos de Jupyter
+*.ipynb
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
